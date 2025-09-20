@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Моят уебсайт — Шаблон</title>
+  <meta name="description" content="Прост, бърз и безплатен шаблон за презентационен сайт.">
+  <!-- ------------------------------------------------------------------
+     Как да използваш този файл:
+     1) Копирай целия код и го запази като файл index.html
+     2) Отвори index.html в браузър за преглед локално
+     3) За хостване: GitHub Pages / Netlify / Vercel (безплатни опции)
+     4) Редактирай текстовете, изображенията и цветовете по-долу.
+  ------------------------------------------------------------------ -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#6C63FF; /* промени за да смениш основния цвят */
+      --bg:#f7f7fb;
+      --card:#ffffff;
+      --text:#222;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);line-height:1.5}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{font-weight:700;color:var(--accent);letter-spacing:-0.5px}
+    nav a{margin-left:18px;text-decoration:none;color:inherit;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:24px;align-items:center;padding:48px 0}
+    .card{background:var(--card);padding:28px;border-radius:14px;box-shadow:0 6px 20px rgba(30,30,60,0.06)}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:12px 0 0;color:#555}
+    .buttons{margin-top:18px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-ghost{border:1px solid #e6e6f0;color:var(--accent);background:transparent;margin-left:10px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+    .feature{padding:18px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfbff)}
+    footer{padding:28px 0;text-align:center;color:#666}
+    /* responsive */
+    @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr}}
+    @media (max-width:600px){.grid{grid-template-columns:1fr}.header-right{display:none}}
+    /* contact form */
+    form input,form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e8e8f0;margin-top:8px}
+    form label{font-weight:600;font-size:14px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">ТвоетоИме</div>
+      <div class="header-right">
+        <nav>
+          <a href="#about">За мен</a>
+          <a href="#services">Услуги</a>
+          <a href="#contact">Контакт</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero card">
+      <div>
+        <h1>Бърз и безплатен уебсайт за твоя бизнес или проект</h1>
+        <p class="lead">Това е готов шаблон — редактирай текста и снимките, за да представиш идеите си. Работи на телефон и компютър.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#contact">Свържи се</a>
+          <a class="btn btn-ghost" href="#about">Научи повече</a>
+        </div>
+      </div>
+      <div style="min-height:160px;display:flex;align-items:center;justify-content:center">
+        <!-- Място за изображение: смени с <img src="..."> -->
+        <div style="width:100%;height:160px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#a6a0ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700">Твоето лого / снимка</div>
+      </div>
+
+      <div class="grid" style="grid-column:1/-1">
+        <div class="feature">
+          <h3>Бързо стартиране</h3>
+          <p>Копирай файла и качи в GitHub Pages или друг хост — сайтът е статичен и няма нужда от сървър.</p>
+        </div>
+        <div class="feature">
+          <h3>Адаптивен дизайн</h3>
+          <p>Изглежда добре на телефон, таблет и десктоп. Променяш лесно шрифтове и цветове.</p>
+        </div>
+        <div class="feature">
+          <h3>Контакт без бекенд</h3>
+          <p>Формата използва mailto за да ти изпраща съобщения (или я свържи към услугa като Formspree за по-добра функционалност).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:20px" class="card">
+      <h2>За мен</h2>
+      <p>Кратко описание — кой си, какво правиш и как можеш да помогнеш на посетителя. Замени с твоя текст.</p>
+    </section>
+
+    <section id="services" style="margin-top:18px" class="card">
+      <h2>Услуги</h2>
+      <div class="grid">
+        <div class="feature"><h4>Услуга 1</h4><p>Кратко описание.</p></div>
+        <div class="feature"><h4>Услуга 2</h4><p>Кратко описание.</p></div>
+        <div class="feature"><h4>Услуга 3</h4><p>Кратко описание.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:18px" class="card">
+      <h2>Контакт</h2>
+      <p>Попълни формата — ще получиш имейл.</p>
+      <form action="mailto:example@domain.com" method="post" enctype="text/plain">
+        <label for="name">Име</label>
+        <input id="name" name="Име" placeholder="Твоето име">
+        <label for="email">Имейл</label>
+        <input id="email" name="Имейл" placeholder="you@example.com">
+        <label for="message">Съобщение</label>
+        <textarea id="message" name="Съобщение" rows="4" placeholder="Кратко съобщение..."></textarea>
+        <div style="margin-top:12px">
+          <button type="submit" class="btn btn-primary">Изпрати</button>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> ТвоетоИме — Всички права запазени.</p>
+    </footer>
+  </div>
+
+  <script>
+    // автоматично обновяване на годината
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Малки указания: замени example@domain.com в action на формата с твоя имейл
+    // Ако искаш помощ да свържем формата с Formspree или Netlify Forms, кажи и ще добавя.
+  </script>
+</body>
+</html>
